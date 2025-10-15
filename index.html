@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f8f9fa;
+        }
+        header {
+            background:rgba(0, 0, 255, 0.574);
+            color: #fff;
+            padding: 40px 0;
+            text-align: center;
+            transition: background-color 0.3s ease;
+        }
+        nav {
+            background:#444;
+            padding: 10px 0;
+            text-align: center;
+            transition: background-color 0.3s ease;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease, transform 0.3s ease;
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 4px;
+        }
+        nav a:hover {
+            color: #ffae00;
+            transform: scale(1.1);
+            background-color: rgba(255, 174, 0, 0.15);
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        section {
+            background: #fff;
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 8px #ddd;
+            transition: box-shadow 0.3s ease, transform 0.3s ease;
+        }
+        section:hover {
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            transform: translateY(-5px);
+        }
+        .profile-img {
+            float: right;
+            margin-left: 30px;
+            border-radius: 50%;
+            width: 120px;
+            transition: transform 0.3s ease;
+        }
+        .profile-img:hover {
+            transform: scale(1.05);
+        }
+        h2 {
+            color: #222;
+            margin-top: 0;
+        }
+        .project-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .project {
+            background: #f0f0f0;
+            border-radius: 6px;
+            padding: 16px;
+            flex: 1 1 250px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+        }
+        .project-card{
+            background: #f0f0f0;
+            border-radius: 6px;
+            padding: 16px;
+            flex: 1 1 250px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+        }
+        .project:hover {
+            background-color: #ffd680;
+            box-shadow: 0 6px 15px rgba(255, 174, 0, 0.4);
+            transform: translateY(-6px);
+        }
+        .project-card:hover{
+            background-color: #ffd680;
+            box-shadow: 0 6px 15px rgba(255, 174, 0, 0.4);
+            transform: translateY(-6px);
+        }
+        .contact-info {
+            font-size: 1.1em;
+        }
+        .social-media {
+            margin-top: 15px;
+        }
+        .social-media a {
+            display: inline-block;
+            margin-right: 16px;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+        .social-media a:hover {
+            transform: scale(1.2);
+        }
+        .social-media img {
+            width: 32px;
+            height: 32px;
+            vertical-align: middle;
+        }
+        .hobby-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .hobby {
+            background: #eee;
+            border-radius: 6px;
+            padding: 10px 18px;
+            transition: background-color 0.3s ease;
+            cursor: default;
+        }
+        .hobby:hover {
+            background-color: #ffd680;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 0 8px;
+            }
+            .project-list {
+                flex-direction: column;
+            }
+            .profile-img {
+                float: none;
+                display: block;
+                margin: 0 auto 24px;
+            }
+            nav {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Poloju Vishnu</h1>
+        <p>Web Developer | Programmer | Student</p>
+    </header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="container">
+        <section id="about" class="about">
+            <img src="./Gemini_Generated_Image_svel0osvel0osvel.png" alt="Profile Photo" class="profile-img">
+            <h2>About Me:</h2>
+             <p>
+                Hi, I’m <strong>Poloju Vishnu</strong> 👋  
+                I’m an enthusiastic IT graduate with a B.Sc. degree from <em>Vikas Degree College (2025)</em>.  
+                I enjoy building clean and user-friendly web applications while constantly learning and improving my skills.  
+            </p>
+            <p>
+                My skill set includes <strong>Python</strong> for programming, <strong>HTML & CSS</strong> for web development,  
+                and <strong>MySQL</strong> for database management. I am also familiar with tools such as  
+                <strong>Git, GitHub, VS Code, and MS Word</strong>, which help me collaborate effectively and manage projects.  
+            </p>
+            <p>
+                My career goal is to become a <strong>professional software developer</strong>, contributing to impactful projects  
+                where I can grow, learn, and apply my knowledge to solve real-world problems.  
+                Beyond coding, I’m interested in problem-solving, teamwork, and exploring new technologies.  
+            </p>
+            <div class="social-media">
+                <a href="https://www.linkedin.com/in/poloju-vishnu-2aaa6233a" target="_blank"><img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn"></a>
+                <a href=": https://github.com/polojuvishnu" target="_blank"><img src="https://img.icons8.com/ios-filled/50/000000/github.png" alt="GitHub"></a>
+            </div>
+        </section>
+        <section id="projects" class="projects">
+            <h2>Projects</h2>
+            <div class="project-list">
+                <div class="project">
+                    <h3>Restaurant Website</h3>
+                    <p>A responsive restaurant website that displays menu, services, and contact information with a modern layout. 
+                        It provides users with a clean interface to explore dishes and easily get in touch.</p>
+                    <p><strong>Technologies:</strong> HTML, CSS</p>
+                </div>
+                <div class="project">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>A personal portfolio website to showcase my skills, projects, and contact details in a professional manner.</p>
+                    <p><strong>Technologies:</strong> HTML, CSS</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Student Management System</h3>
+                        <p>A Python + MySQL-based project to manage student records. 
+                        It supports CRUD operations (Create, Read, Update, Delete) for student details such as name, roll number, and grades.</p>
+                         <p><strong>Technologies:</strong> Python, MySQL</p>
+                </div>
+            </div>
+        </section>
+        <section id="hobbies" class="hobbies">
+            <h2>Hobbies & Extra Activities</h2>
+            <div class="hobby-list">
+                <div class="hobby">fitness, reading, sports.</div>
+                <div class="hobby">Art & Drawing</div>
+                <div class="hobby">Programming Challenges</div>
+                <div class="hobby">Reading Technology Blogs</div>
+                <div class="hobby">Religious & Cultural Activities</div>
+            </div>
+            <p>
+                I regularly participate in local art and craft workshops, I play coding games with friends, and attend Hindu cultural festivals. These activities help me develop creativity, teamwork, and a deeper appreciation for tradition.
+            </p>
+        </section>
+        <section id="contact" class="contact">
+            <h2>Contact</h2>
+            <div class="contact-info">
+                <p>Email:vishnupoloju066@gmail.com</p>
+                <p>LinkedIn:<a href="//www.linkedin.com/in/poloju-vishnu-2aaa6233a">//www.linkedin.com/in/poloju-vishnu-2aaa6233a</a> </p>
+                <p>Location: Hyderabad, India</p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
